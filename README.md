@@ -6,7 +6,7 @@ I find bugs in AI agent frameworks. <!-- total:start -->124<!-- total:end --> of
 
 Third year of CS at ABV-IIITM Gwalior. My AI control paper is under review at an AAAI-27 workshop.
 
-[LinkedIn](https://linkedin.com/in/somay-kousis-630ab1313)&nbsp;&nbsp; [Instagram](https://www.instagram.com/somay.ipynb/)&nbsp;&nbsp; somaykousis@gmail.com
+[LinkedIn](https://linkedin.com/in/somay-kousis-630ab1313)&nbsp;&nbsp; [Instagram](https://www.instagram.com/somay.pyplot/)&nbsp;&nbsp; somaykousis@gmail.com
 
 <br clear="left" />
 
