@@ -38,7 +38,7 @@ ORGS = {
     "intel": ("openvinotoolkit", "Intel OpenVINO"),
     "krkn": ("krkn-chaos", "CNCF krkn"),
     "llm4s": ("llm4s", "LLM4S"),
-    "anthropic": ("anthropics", "Anthropic"),
+    "anthropic-mark": ("anthropics", "Anthropic"),
 }
 
 # Orgs whose merged PRs can no longer be found by search. microsoft/agent-framework
