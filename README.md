@@ -1,6 +1,7 @@
+<a href="https://somay-kousis.github.io"><img src="assets/banner.svg" width="100%" alt="Hi, I'm Somay. I fix and build AI agent frameworks, mostly in open source. Come walk around my town at somay-kousis.github.io" /></a>
+
 <img align="left" src="assets/knight.svg" width="130" alt="" />
 
-**Somay Kousis**
 
 I fix and build AI agent frameworks. <!-- total:start -->137<!-- total:end --> of my PRs are merged at NVIDIA, Google, Microsoft, Intel, Anthropic, Mandiant and CNCF, all since Oct 13.
 
@@ -10,7 +11,7 @@ CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is under review at a
 
 <br clear="left" />
 
-## Merged upstream
+<img src="assets/signs/merged.svg" height="62" alt="Merged upstream" />
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3ANVIDIA"><img src="assets/logos/nvidia.svg" width="7%" alt="NVIDIA 49 merged" /></a><a href="https://github.com/google/adk-python/commits?author=Somay-kousis"><img src="assets/logos/google.svg" width="7%" alt="Google 10 merged" /></a><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Aopenvinotoolkit"><img src="assets/logos/intel.svg" width="7%" alt="Intel OpenVINO 11 merged" /></a><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Akrkn-chaos"><img src="assets/logos/krkn.svg" width="7%" alt="CNCF krkn 12 merged" /></a><img src="assets/logos/microsoft.svg" width="7%" alt="Microsoft 3 merged" /><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Allm4s"><img src="assets/logos/llm4s.svg" width="7%" alt="LLM4S 45 merged" /></a><a href="https://github.com/anthropics/claude-agent-sdk-python/pull/1388"><img src="assets/logos/anthropic-mark.svg" width="7%" alt="Anthropic 1 merged" /></a>
 
@@ -34,7 +35,7 @@ A few I like:
 
 In LLM4S I write the design first, as an RFC, then ship it in slices a reviewer can hold in their head: [RFC 0009](https://github.com/llm4s/llm4s/pull/2614) (the model call contract), [RFC 0012](https://github.com/llm4s/llm4s/pull/3466) (AG-UI support) and [RFC 0013](https://github.com/llm4s/llm4s/pull/3467) (llm4s-eval), plus scheduled runs and run-completion webhooks.
 
-## Experience
+<img src="assets/signs/experience.svg" height="62" alt="Experience" />
 
 **Mercor**, AI trainer (freelance), Oct 2026\
 Recorded expert computer-use trajectories for agent training across GitHub, LeetCode and Google Workspace, checked against a 36-check QC pipeline. Built the Python tool that packages each recording.
@@ -49,7 +50,7 @@ Built the orchestrator behind 10,000+ daily tasks. Misrouted payloads fell 33%. 
 
 <img src="assets/stitched-year.svg" width="100%" alt="Hornet stands in the middle of my contribution year, with a red thread running behind her. One stitch for each day I contributed. It gets dense from October." />
 
-## Agent safety
+<img src="assets/signs/safety.svg" height="62" alt="Agent safety" />
 
 What does an agent do when nobody is checking, and how would you know?
 
@@ -84,7 +85,7 @@ My paper, sole author, under review at the Loyal Agents workshop at AAAI-27 ([pr
 
 > Does an untrusted agent reveal more of a hidden objective to an overseer it thinks is a collaborator than to one it knows is a monitor?
 
-## Also built
+<img src="assets/signs/built.svg" height="62" alt="Also built" />
 
 <table>
 <tr><td><a href="https://github.com/Somay-kousis/PaperPlanes">PaperPlanes</a></td><td>Research memory where old facts get closed instead of overwritten. 25 writers updating one counter at once: CockroachDB kept all 25 updates, a flat file kept 1. 3rd at the CockroachDB Hackathon, solo.</td></tr>
@@ -95,7 +96,7 @@ My paper, sole author, under review at the Loyal Agents workshop at AAAI-27 ([pr
 <tr><td><a href="https://github.com/Somay-kousis/pixels">pixels</a></td><td>macOS desktop pets that remind you to drink water and take walks.</td></tr>
 </table>
 
-## On the record
+<img src="assets/signs/record.svg" height="62" alt="On the record" />
 
 - Dedicated Contributor, CNCF Krkn, Dec 2026
 - Top 10%, Apart x CeSIA AI Incident Response Sprint
