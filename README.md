@@ -10,10 +10,6 @@ CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is under review at a
 
 <br clear="left" />
 
-<a href="https://somay-kousis.github.io"><img src="assets/town.gif" width="100%" alt="My portfolio: a hand-drawn town. The NVIDIA workshop replays an agent making a 4th tool call when the limit was 3." /></a>
-
-My portfolio is a small town where my agents live. [Come walk around](https://somay-kousis.github.io).
-
 ## Merged upstream
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3ANVIDIA"><img src="assets/logos/nvidia.svg" width="7%" alt="NVIDIA 49 merged" /></a><a href="https://github.com/google/adk-python/commits?author=Somay-kousis"><img src="assets/logos/google.svg" width="7%" alt="Google 10 merged" /></a><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Aopenvinotoolkit"><img src="assets/logos/intel.svg" width="7%" alt="Intel OpenVINO 11 merged" /></a><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Akrkn-chaos"><img src="assets/logos/krkn.svg" width="7%" alt="CNCF krkn 12 merged" /></a><img src="assets/logos/microsoft.svg" width="7%" alt="Microsoft 3 merged" /><a href="https://github.com/pulls?q=is%3Apr+author%3ASomay-kousis+is%3Amerged+org%3Allm4s"><img src="assets/logos/llm4s.svg" width="7%" alt="LLM4S 45 merged" /></a><a href="https://github.com/anthropics/claude-agent-sdk-python/pull/1388"><img src="assets/logos/anthropic-mark.svg" width="7%" alt="Anthropic 1 merged" /></a>
