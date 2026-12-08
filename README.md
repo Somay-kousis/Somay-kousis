@@ -4,11 +4,15 @@
 
 I find bugs in AI agent frameworks. <!-- total:start -->137<!-- total:end --> of my fixes are merged at NVIDIA, Google, Microsoft, Intel, Anthropic, Mandiant and CNCF, all since Oct 13.
 
-Third year of CS at ABV-IIITM Gwalior. My AI control paper is under review at an AAAI-27 workshop.
+CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is under review at an AAAI-27 workshop.
 
 [Portfolio](https://somay-kousis.github.io)&nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/somay-kousis-630ab1313)&nbsp;&nbsp; [Instagram](https://www.instagram.com/somay.pyplot/)&nbsp;&nbsp; somaykousis@gmail.com
 
 <br clear="left" />
+
+<a href="https://somay-kousis.github.io"><img src="assets/town.gif" width="100%" alt="My portfolio: a hand-drawn town. The NVIDIA workshop replays an agent making a 4th tool call when the limit was 3." /></a>
+
+My portfolio is a small town where my agents live. [Come walk around](https://somay-kousis.github.io).
 
 ## Merged upstream
 
@@ -38,7 +42,7 @@ A few I like:
 Built a launch-ready LinkedIn networking product alone in 7 days, then red-teamed it and landed 21 security fixes.
 
 **RYSE Technologies**, AI systems intern, Jul to Aug 2026\
-Built the orchestrator behind 10,000+ daily tasks. Misrouted payloads fell 33%. I was the first intern, and I delegated work to the 3 junior interns who joined after.
+Built the orchestrator behind 10,000+ daily tasks. Misrouted payloads fell 33%. I owned the system and delegated work to the 3 interns who joined after.
 
 <br />
 
@@ -92,6 +96,7 @@ My paper, sole author, under review at the Loyal Agents workshop at AAAI-27 ([pr
 
 ## On the record
 
+- Dedicated Contributor, CNCF Krkn, Dec 2026
 - Top 10%, Apart x CeSIA AI Incident Response Sprint
 - Winner, Egoist Machines (YC S26) Ideathon 2026, captain of a team of 4
 - 3rd, CockroachDB Hackathon, solo
