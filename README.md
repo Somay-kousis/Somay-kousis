@@ -2,7 +2,7 @@
 
 **Somay Kousis**
 
-I find bugs in AI agent frameworks. <!-- total:start -->137<!-- total:end --> of my fixes are merged at NVIDIA, Google, Microsoft, Intel, Anthropic, Mandiant and CNCF, all since Oct 13.
+I fix and build AI agent frameworks. <!-- total:start -->137<!-- total:end --> of my PRs are merged at NVIDIA, Google, Microsoft, Intel, Anthropic, Mandiant and CNCF, all since Oct 13.
 
 CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is under review at an AAAI-27 workshop.
 
@@ -32,10 +32,15 @@ A few I like:
 
 [garak #2315](https://github.com/NVIDIA/garak/pull/2315), [NeMo #2365](https://github.com/NVIDIA/NeMo-Agent-Toolkit/pull/2365), [OpenVINO #38951](https://github.com/openvinotoolkit/openvino/pull/38951). [Every one, with what it did](more.md).
 
+In LLM4S I write the design first, as an RFC, then ship it in slices a reviewer can hold in their head: [RFC 0009](https://github.com/llm4s/llm4s/pull/2614) (the model call contract), [RFC 0012](https://github.com/llm4s/llm4s/pull/3466) (AG-UI support) and [RFC 0013](https://github.com/llm4s/llm4s/pull/3467) (llm4s-eval), plus scheduled runs and run-completion webhooks.
+
 ## Experience
 
+**Mercor**, AI trainer (freelance), Oct 2026\
+Recorded expert computer-use trajectories for agent training across GitHub, LeetCode and Google Workspace, checked against a 36-check QC pipeline. Built the Python tool that packages each recording.
+
 **Standout**, freelance for a US client, Aug to Nov 2026\
-Built a launch-ready LinkedIn networking product alone in 7 days, then red-teamed it and landed 21 security fixes.
+Shipped a live, paying LinkedIn networking product alone in 7 days, then red-teamed it over 5 rounds and landed 21 security fixes.
 
 **RYSE Technologies**, AI systems intern, Jul to Aug 2026\
 Built the orchestrator behind 10,000+ daily tasks. Misrouted payloads fell 33%. I owned the system and delegated work to the 3 interns who joined after.
