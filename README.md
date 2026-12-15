@@ -1,5 +1,3 @@
-<a href="https://somay-kousis.github.io"><img src="assets/banner.svg" width="100%" alt="Hi, I'm Somay. I fix and build AI agent frameworks, mostly in open source. Come walk around my town at somay-kousis.github.io" /></a>
-
 <img align="left" src="assets/knight.svg" width="130" alt="" />
 
 
