@@ -3,7 +3,7 @@
 
 I fix and build AI agent frameworks. <!-- total:start -->178<!-- total:end --> of my PRs are merged at NVIDIA, Google, Microsoft, Intel, Anthropic, Mandiant and CNCF, all since Oct 13.
 
-CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is under review at an AAAI-27 workshop.
+CS at ABV-IIITM Gwalior, class of 2028. My AI control paper is out as a preprint.
 
 [Portfolio](https://somay-kousis.github.io)&nbsp;&nbsp; [LinkedIn](https://linkedin.com/in/somay-kousis-630ab1313)&nbsp;&nbsp; [Instagram](https://www.instagram.com/somay.pyplot/)&nbsp;&nbsp; somaykousis@gmail.com
 
@@ -79,14 +79,14 @@ fixed lab    9/9 controls pass
 
 ### [Perceived Oversight](https://github.com/Somay-kousis/Perceived-Oversight)
 
-My paper, sole author, under review at the Loyal Agents workshop at AAAI-27 ([preprint](https://doi.org/10.5281/zenodo.24081592)). The real monitoring never changes, only what the agent believes. In a 108-episode pilot, 12 of 15 attacks scored above the highest honest run through the broker, against 0 of 5 without it. The main study is next.
+My paper, sole author, a [preprint](https://doi.org/10.5281/zenodo.24081592). The real monitoring never changes, only what the agent believes. In a 108-episode pilot, 12 of 15 attacks scored above the highest honest run through the broker, against 0 of 5 without it. The main study is next.
 
 > Does an untrusted agent reveal more of a hidden objective to an overseer it thinks is a collaborator than to one it knows is a monitor?
 
 <img src="assets/signs/built.svg" height="62" alt="Also built" />
 
 <table>
-<tr><td><a href="https://github.com/Somay-kousis/PaperPlanes">PaperPlanes</a></td><td>Research memory where old facts get closed instead of overwritten. 25 writers updating one counter at once: CockroachDB kept all 25 updates, a flat file kept 1. 3rd at the CockroachDB Hackathon, solo.</td></tr>
+<tr><td><a href="https://github.com/Somay-kousis/PaperPlanes">PaperPlanes</a></td><td>Research memory where old facts get closed instead of overwritten. 25 writers updating one counter at once: CockroachDB kept all 25 updates, a flat file kept 1.</td></tr>
 <tr><td><a href="https://github.com/Somay-kousis/RabbitHole">RabbitHole</a></td><td>A LangGraph courtroom that kept generating 6 to 8 perspectives when asked for 2. Moving the count into a state schema fixed it and cut time to verdict from 19.8s to 9.8s.</td></tr>
 <tr><td><a href="https://ayeayecaptain.vercel.app">aye aye</a></td><td>Records the file changes an AI coding agent makes, with the prompt behind them. The check is next.</td></tr>
 <tr><td><a href="https://github.com/Somay-kousis/podman-flake-agent">podman-flake-agent</a></td><td>CI flake triage where <code>unknown</code> is a valid verdict, because calling a real race condition a flake tells a maintainer to re-run a genuine bug.</td></tr>
@@ -99,7 +99,6 @@ My paper, sole author, under review at the Loyal Agents workshop at AAAI-27 ([pr
 - Dedicated Contributor, CNCF Krkn, Dec 2026
 - Top 10%, Apart x CeSIA AI Incident Response Sprint
 - Winner, Egoist Machines (YC S26) Ideathon 2026, captain of a team of 4
-- 3rd, CockroachDB Hackathon, solo
 - 2nd, Hacksagon 2024, hardware track
 - Agentic AI domain lead at GDG on Campus: ran sessions for 250+ students, interviewed 120+ applicants
 - Published poetry in *Camas* (Linfield University)

@@ -142,7 +142,7 @@ The paper. Does an untrusted agent reveal more of a hidden objective to an overs
 
 ## Also built
 
-**[PaperPlanes](https://github.com/Somay-kousis/PaperPlanes)**, 3rd at the CockroachDB Hackathon, solo. Research memory where a superseded fact is closed with `valid_to` instead of overwritten. 25 concurrent writers on one counter: all 25 held under SERIALIZABLE retries, where a flat file kept 1.
+**[PaperPlanes](https://github.com/Somay-kousis/PaperPlanes)**. Research memory where a superseded fact is closed with `valid_to` instead of overwritten. 25 concurrent writers on one counter: all 25 held under SERIALIZABLE retries, where a flat file kept 1.
 
 **[RabbitHole](https://github.com/Somay-kousis/RabbitHole)**. A LangGraph courtroom that, asked for 2 perspectives, kept generating 6 to 8 and hit Groq's rate limit. Prompt rewording never fixed it. Moving the count into a state schema the moderator schedules against did, and time to verdict went from 19.8s to 9.8s.
 
@@ -155,7 +155,7 @@ The paper. Does an untrusted agent reveal more of a hidden objective to an overs
 <br />
 
 - [Co-op Purchase Coordinator](https://github.com/Somay-kousis/Co-op-Purchase-Coordinator): second-price auctions and coalition discounts for agents buying from the same seller.
-- [Co-Founder Memory](https://github.com/Somay-kousis/Co-Founder-Memory): a 19-node LangGraph with a nightly dossier pipeline on pgvector.
+- Co-Founder Memory (private): a 19-node LangGraph with a nightly dossier pipeline on pgvector.
 - [Oeuvre](https://github.com/Somay-kousis/Oeuvre), [The Last Library](https://github.com/Somay-kousis/The-Last-Library): RAG projects from when I was learning retrieval.
 - [SteelCareer](https://github.com/Somay-kousis/SteelCareer): a hiring platform shipped to a real client.
 - [House Price Prediction System](https://github.com/Somay-kousis/House-Price-Prediction-System): my first ML project, kept on purpose.
@@ -168,7 +168,6 @@ The paper. Does an untrusted agent reveal more of a hidden objective to an overs
 
 - Top 10%, Apart x CeSIA AI Incident Response Sprint
 - Winner, Egoistic Ideathon 2026, captain of a team of 4
-- 3rd, CockroachDB Hackathon, solo
 - 2nd, Hacksagon 2024, hardware track
 - Agentic AI domain lead, GDG on Campus ABV-IIITM
 - Published poetry in *Camas* (Linfield University)
